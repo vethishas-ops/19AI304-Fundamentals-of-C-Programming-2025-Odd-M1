@@ -133,6 +133,8 @@ int main() {
 <img width="340" height="117" alt="image" src="https://github.com/user-attachments/assets/a63e4967-d641-4916-878d-3da75d4ba356" />
 
 # Result: 
+Thus, the program was implemented and executed successfully, and the required output was obtained.
+
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
